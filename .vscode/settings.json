@@ -1,0 +1,7 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "c:\\Users\\AKISHA\\AppData\\Local\\Microsoft\\Windows\\INetCache\\IE\\26O8XGRA\\mysql-connector-j-26.10.0[1].jar",
+        "c:\\Users\\AKISHA\\AppData\\Local\\Microsoft\\Windows\\INetCache\\IE\\MKVJ0FY8\\mysql-connector-j-26.10.0[1].jar"
+    ]
+}
