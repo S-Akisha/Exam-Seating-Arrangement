@@ -1,0 +1,42 @@
+Exam Seating Arrangement & Hall Ticket Generator
+
+Project Overview
+
+The Exam Seating Arrangement & Hall Ticket Generator is a Java-based desktop application developed using Java Swing and MySQL. This project helps administrators manage examination activities efficiently by organizing student details, exam information, examination rooms, and seating arrangements.
+
+It also provides hall ticket generation and examination reports, reducing manual work and making the examination management process easier.
+
+Technologies Used
+
+- Java
+- Java Swing (GUI)
+- MySQL Database
+- JDBC
+- Visual Studio Code
+
+Modules
+
+1. Admin Login – Provides secure administrator login.
+2. Student Management – Add, update, delete, and view student details.
+3. Exam Management – Manage examination details and schedules.
+4. Room Management – Maintain examination hall and room information.
+5. Seat Allocation – Allocate seats to students.
+6. Hall Ticket Generation – Generate hall tickets containing student and examination details.
+7. Reports – View examination reports and seating arrangements.
+
+Key Features
+
+- User-friendly graphical interface.
+- MySQL database connectivity.
+- Centralized student and examination management.
+- Easy room and seat allocation.
+- Hall ticket generation.
+- Examination report management.
+
+Purpose
+
+The main objective of this project is to simplify examination management, reduce manual paperwork, and organize seating arrangements effectively.
+
+Developed Using
+
+Java Swing, JDBC, and MySQL.
